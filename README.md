@@ -100,4 +100,4 @@ Contoh variabel `.obs` yang memicu rebuild di `KesehatanListView`:
 ---
 
 ## Link Video Penjelasan
-- **YouTube:** *(Tambahkan link video YouTube Unlisted/Public minimal 5 menit setelah direkam)*
+- https://youtu.be/Pe_oUdkkjzs?si=FjMbWRQ55m2LOenL
